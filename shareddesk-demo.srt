@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:24,000
+Two assistants, two owners. They share work - never private memory.
+
+2
+00:00:24,000 --> 00:00:50,000
+Watch liu fail to read yx's private rule: None. Isolation by construction - the only private-to-shared path is an explicit, audited promotion.
+
+3
+00:00:50,000 --> 00:01:16,000
+The shared layer is a task board: status, next step, one executor, and an approval gate. Payment- and KYC-gated work can never auto-run.
+
+4
+00:01:16,000 --> 00:01:42,000
+Both edit the same task offline. Vector clocks detect it; the stricter safety gate wins; the losing version stays in the audit trail.
+
+5
+00:01:42,000 --> 00:02:10,000
+Retrieval is relevance-scored and reports missing terms. Feedback reweights it - the second search scores higher. One agent's learning becomes every agent's advantage.
+
+6
+00:02:10,000 --> 00:02:34,000
+Sessions stored verbatim with summaries; outputs versioned with provenance - v1 by yx, v2 by liu. All six Meko context parts, first-class.
+
+7
+00:02:34,000 --> 00:03:00,000
+liu is low on quota, so work flows to yx; account-bound tasks stay with their owner. This is how the real deployment survives free tiers.
+
+8
+00:03:00,000 --> 00:03:26,000
+liu reads only deltas. Measured: 93.3% fewer context characters than re-briefing every round, at equal task quality.
+
+9
+00:03:26,000 --> 00:03:52,000
+One explain() call: who, what, when, hash-chained. Tamper with history and verification fails. Show your work, literally.
+
+10
+00:03:52,000 --> 00:04:20,000
+Verified live on a real Meko datapack over MCP. The local engine reproduces everything offline for judges - backend always reported honestly.
+
+11
+00:04:20,000 --> 00:04:42,000
+SharedDesk: share conclusions, isolate private memory, gate the consequential, prove everything. Built on Meko, battle-tested by two real assistants.
